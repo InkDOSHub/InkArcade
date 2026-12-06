@@ -1,3 +1,5 @@
+> **Archived (2026-12-06).** InkArcade is retired and no longer part of the InkDOS Hub. This repository is kept read-only for history.
+
 <p align="center"><img src=".github/icon.svg" width="96" alt="InkArcade icon"></p>
 
 <h1 align="center">InkArcade</h1>
